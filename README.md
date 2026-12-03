@@ -23,7 +23,7 @@
 
 1. <img src="assets/icons/sprout.svg" width="16" height="16" alt=""> **What this is.** A place being kept. It holds no logo, no photograph and no artwork of Heather's. The shelves are empty on purpose.
 2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** Heather. It asks for nothing.
-3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Nothing. The first step is a conversation, and it has not happened yet.
+3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Nothing. The first step is a conversation, whenever Heather likes.
 
 ## <img src="assets/icons/list-checks.svg" width="24" height="24" alt=""> What's here
 
