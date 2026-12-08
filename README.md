@@ -35,14 +35,14 @@ brand-assets/
 ├── LICENSE                ← what the licences cover, and what stays outside them
 ├── PROVENANCE.md          ← each file, where it came from and when
 ├── PUBLIC-LANE-MEDIA.txt  ← the folders a person approved for pictures: none yet
-├── logo/                  ← empty
+├── logo/                  ← no logo; in logo/clear/, one placeholder feather for the foot of printed pages
 ├── photos/                ← empty
 ├── art/                   ← empty
 ├── banner/                ← one banner the lab drew, a placeholder
 └── assets/                ← this page's own banner and icons
 ```
 
-The only pictures here are two banners the lab's script drew and the icons on these pages. None of them is Heather's, and none is a logo.
+The only pictures here are two banners the lab's script drew, the icons on these pages, and one placeholder feather a helper drew for the foot of printed pages ([`logo/README.md`](logo/README.md)). None of them is Heather's, and none is a logo.
 
 ## <img src="assets/icons/heart.svg" width="24" height="24" alt=""> What arrives will be Heather's
 
