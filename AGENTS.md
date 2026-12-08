@@ -4,7 +4,7 @@ The rulebook for every AI helper working here: Claude Code, Codex, Cursor, Copil
 
 **House:** `FindYourFeathers`, a home on GitHub kept for Heather · **Kept for:** Heather, with an owner's seat kept ready · **Technical steward:** the second owner (`@drasticstatic`), who keeps this home for Heather · **Working branch:** `main`, by a branch and a pull request
 
-This is the shelf for a look, if Heather ever wants one here. Its three shelves (art, logo, photos) hold no file of Heather's, and the sage these pages wear is the lab's placeholder. It is for Heather, and for anyone who needs to know what may be used and how. What goes on a shelf as Heather's is Heather's to bring and to approve.
+This is the shelf for a look, if Heather ever wants one here. Its three shelves (art, logo, photos) hold no file of Heather's, and the plum these pages wear is the lab's placeholder. It is for Heather, and for anyone who needs to know what may be used and how. What goes on a shelf as Heather's is Heather's to bring and to approve.
 
 ## Read first
 
@@ -30,7 +30,7 @@ This repository's `README.md`. Then, in this home's `ops-standard-operating-proc
 16. **Nothing private.** This repository is public once it is on GitHub. No path on anyone's computer, no private repository's contents, and no helper's notes go in it.
 17. **No picture without its row, and none without Heather's word.** A picture of Heather's arrives only when Heather brings it or says yes to it, and with a row in `PROVENANCE.md`: where it came from and the date. All rights stay Heather's, outside every licence here.
 18. **Never draw a mark for Heather.** No helper draws, recolours or re-letters a logo, and no banner here is one. The feathers on findyourfeathers.org are Heather's, and are not copied here.
-19. **The tone is sage** (`4f8a63`, `1f3b2c`, `3f6e51`, `e6f2ea`), the family this home's `proposals` already wears.
+19. **The tone is plum** (`8c6aa0`, `4b3657`, `6d517d`, `f4edf7`), the family this home's `proposals` wears. Its deep shade is the colour of the main button on findyourfeathers.org, as read on 2026-12-07.
 
 ## Where the words live
 

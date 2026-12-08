@@ -1,15 +1,15 @@
 <!-- readme-standard: 2026-11-02 -->
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="FindYourFeathers brand-assets: a three-sided form draws itself in sage, one side for each empty shelf.">
+<img src="assets/banner.svg" width="100%" alt="FindYourFeathers brand-assets: a three-sided form draws itself in plum, one side for each empty shelf.">
 
 # FindYourFeathers: brand-assets
 
 *Three empty shelves, kept for a logo, photographs and artwork that are Heather's to bring, or not.*
 
-![Holds](https://img.shields.io/badge/Holds-nothing_yet-4f8a63?style=flat-square)
-![Status](https://img.shields.io/badge/Status-kept_ready-1f3b2c?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--11--23-3f6e51?style=flat-square)
+![Holds](https://img.shields.io/badge/Holds-nothing_yet-8c6aa0?style=flat-square)
+![Status](https://img.shields.io/badge/Status-kept_ready-4b3657?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--11--23-6d517d?style=flat-square)
 ![For](https://img.shields.io/badge/For-Heather-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** FindYourFeathers › `brand-assets` · public · `main` is the working branch
@@ -50,7 +50,7 @@ Anything Heather ever places here is Heather's alone. It sits outside this repos
 
 ## <img src="assets/icons/shapes.svg" width="24" height="24" alt=""> The colour on these pages
 
-These pages wear a sage the lab chose, so the home has a colour while it waits: `4f8a63`, `1f3b2c`, `3f6e51`, `e6f2ea`. It is not a brand colour and it decides nothing. It can change in an afternoon.
+These pages wear a plum the lab chose, so the home has a colour while it waits: `8c6aa0`, `4b3657`, `6d517d`, `f4edf7`. The deepest of the four is the colour of the main button on Heather's own site, as read on 2026-12-07; the other three are lighter shades of it. It is not a brand colour and it decides nothing. It can change in an afternoon.
 
 ## <img src="assets/icons/key-round.svg" width="24" height="24" alt=""> Who keeps it
 

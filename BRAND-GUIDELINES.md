@@ -11,7 +11,7 @@ If Heather ever brings a name, a logo or a picture, this page will say how it ma
 ## <img src="assets/icons/circle-check.svg" width="20" height="20" alt=""> What is true today
 
 - The name **FindYourFeathers** is the name of this home on GitHub. Use it to say where a page lives, and for nothing more.
-- The banners and the sage on these pages are the lab's placeholders. They are not a logo and not a brand colour.
+- The banners and the plum on these pages are the lab's placeholders. They are not a logo and not a brand colour.
 - Nothing here says that Heather endorses, sponsors or is part of anything.
 
 ## <img src="assets/icons/triangle-alert.svg" width="20" height="20" alt=""> Please don't

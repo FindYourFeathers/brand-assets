@@ -1,8 +1,8 @@
 # <img src="assets/icons/fingerprint.svg" width="28" height="28" alt=""> Provenance: where every file came from
 
-![Of Heather's](https://img.shields.io/badge/Of_Heather%27s-nothing_yet-4f8a63?style=flat-square)
-![Drawn](https://img.shields.io/badge/Drawn_by_the_lab-2_banners-1f3b2c?style=flat-square)
-![Read](https://img.shields.io/badge/Read_in-2026--11--23-3f6e51?style=flat-square)
+![Of Heather's](https://img.shields.io/badge/Of_Heather%27s-nothing_yet-8c6aa0?style=flat-square)
+![Drawn](https://img.shields.io/badge/Drawn_by_the_lab-2_banners-4b3657?style=flat-square)
+![Read](https://img.shields.io/badge/Read_in-2026--11--23-6d517d?style=flat-square)
 ![For](https://img.shields.io/badge/For-Heather_and_the_helpers-64748b?style=flat-square)
 
 **Nothing of Heather's is in this repository.** No logo, no photograph and no artwork has been copied in from anywhere. This page lists every picture that is here, and it will list each file that arrives with where it came from and when.

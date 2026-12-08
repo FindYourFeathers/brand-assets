@@ -16,9 +16,9 @@
     .halo { opacity: 0 }
   </style>
   <defs>
-    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#122021"/><stop offset="1" stop-color="#0d151d"/></linearGradient>
-    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="668" y1="0" x2="1160" y2="0"><stop offset="0.00" stop-color="#3f6e51"/><stop offset="0.50" stop-color="#4f8a63"/><stop offset="1.00" stop-color="#a2c3ad"/></linearGradient>
-    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="620" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#4f8a63" stop-opacity="0"/><stop offset=".35" stop-color="#4f8a63"/><stop offset="1" stop-color="#a2c3ad"/></linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#231e31"/><stop offset="1" stop-color="#131423"/></linearGradient>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="668" y1="0" x2="1160" y2="0"><stop offset="0.00" stop-color="#705480"/><stop offset="0.50" stop-color="#8c6aa0"/><stop offset="1.00" stop-color="#c5b2d0"/></linearGradient>
+    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="620" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#8c6aa0" stop-opacity="0"/><stop offset=".35" stop-color="#8c6aa0"/><stop offset="1" stop-color="#c5b2d0"/></linearGradient>
     <clipPath id="card"><rect width="1200" height="260" rx="18"/></clipPath>
   </defs>
   <g clip-path="url(#card)">
@@ -31,36 +31,36 @@
     <path class="draw" pathLength="100" d="M1106.0 112.7C991.8 119.4 813.3 134.4 722.9 147.5" fill="none" stroke="url(#line)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.20s"/>
     <path class="draw" pathLength="100" d="M1106.0 112.7C977.4 133.6 778.3 184.4 685.3 173.6" fill="none" stroke="url(#line)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.45s"/>
     <path class="draw" pathLength="100" d="M1106.0 112.7C973.3 146.2 835.5 208.2 739.6 198.5" fill="none" stroke="url(#line)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.70s"/>
-    <path class="draw" pathLength="100" d="M877.8 69.5Q866.2 71.8 902.5 74.1" fill="none" stroke="#2d503f" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.80s"/>
-    <path class="draw" pathLength="100" d="M762.9 56.8Q746.3 65.4 789.8 74.1" fill="none" stroke="#2d503f" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.40s"/>
-    <path class="draw" pathLength="100" d="M902.5 74.1Q883.7 88.6 912.9 103.2" fill="none" stroke="#2d503f" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.05s"/>
-    <path class="draw" pathLength="100" d="M789.8 74.1Q730.7 87.3 731.5 100.5" fill="none" stroke="#2d503f" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.65s"/>
-    <path class="draw" pathLength="100" d="M912.9 103.2Q872.4 117.0 879.9 130.9" fill="none" stroke="#2d503f" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.30s"/>
-    <path class="draw" pathLength="100" d="M731.5 100.5Q689.4 114.3 707.3 128.1" fill="none" stroke="#2d503f" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.90s"/>
-    <path class="draw" pathLength="100" d="M879.9 130.9Q855.8 130.5 879.7 130.0" fill="none" stroke="#2d503f" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.55s"/>
-    <path class="draw" pathLength="100" d="M707.3 128.1Q685.1 137.8 722.9 147.5" fill="none" stroke="#2d503f" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:3.15s"/>
-    <path class="draw" pathLength="100" d="M879.7 130.0Q831.7 146.8 831.7 163.6" fill="none" stroke="#2d503f" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.80s"/>
-    <path class="draw" pathLength="100" d="M722.9 147.5Q674.1 160.5 685.3 173.6" fill="none" stroke="#2d503f" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:3.40s"/>
-    <path class="draw" pathLength="100" d="M831.7 163.6Q842.2 168.9 900.8 174.2" fill="none" stroke="#2d503f" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:3.05s"/>
-    <path class="draw" pathLength="100" d="M685.3 173.6Q682.4 186.1 739.6 198.5" fill="none" stroke="#2d503f" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:3.65s"/>
-    <circle class="arrive" style="animation-delay:1.40s" cx="762.9" cy="56.8" r="4.5" fill="#4f8a63"/>
-    <circle class="arrive" style="animation-delay:1.65s" cx="789.8" cy="74.1" r="4.5" fill="#4f8a63"/>
-    <circle class="arrive" style="animation-delay:1.90s" cx="731.5" cy="100.5" r="4.5" fill="#4f8a63"/>
-    <circle class="arrive" style="animation-delay:2.15s" cx="707.3" cy="128.1" r="4.5" fill="#4f8a63"/>
-    <circle class="arrive" style="animation-delay:2.40s" cx="722.9" cy="147.5" r="4.5" fill="#4f8a63"/>
-    <circle class="arrive" style="animation-delay:2.65s" cx="685.3" cy="173.6" r="4.5" fill="#4f8a63"/>
-    <circle class="arrive" style="animation-delay:2.90s" cx="739.6" cy="198.5" r="4.5" fill="#4f8a63"/>
-    <circle class="arrive" style="animation-delay:2.20s" cx="877.8" cy="69.5" r="2.5" fill="#2d503f"/>
-    <circle class="arrive" style="animation-delay:2.45s" cx="902.5" cy="74.1" r="2.5" fill="#2d503f"/>
-    <circle class="arrive" style="animation-delay:2.70s" cx="912.9" cy="103.2" r="2.5" fill="#2d503f"/>
-    <circle class="arrive" style="animation-delay:2.95s" cx="879.9" cy="130.9" r="2.5" fill="#2d503f"/>
-    <circle class="arrive" style="animation-delay:3.20s" cx="879.7" cy="130.0" r="2.5" fill="#2d503f"/>
-    <circle class="arrive" style="animation-delay:3.45s" cx="831.7" cy="163.6" r="2.5" fill="#2d503f"/>
-    <circle class="arrive" style="animation-delay:3.70s" cx="900.8" cy="174.2" r="2.5" fill="#2d503f"/>
-    <circle class="halo" cx="1106.0" cy="112.7" r="18" fill="none" stroke="#a2c3ad" stroke-width="2"/>
-    <circle class="breathe" cx="1106.0" cy="112.7" r="14" fill="#4f8a63"/>
-    <circle cx="1106.0" cy="112.7" r="5.5" fill="#e6f2ea"/>
-    <rect x="0.0" y="248" width="300.5" height="12" fill="#1f3b2c"/><rect x="300.0" y="248" width="300.5" height="12" fill="#3f6e51"/><rect x="600.0" y="248" width="300.5" height="12" fill="#4f8a63"/><rect x="900.0" y="248" width="300.5" height="12" fill="#e6f2ea"/>
-    <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><text x="56" y="72.0" fill="#5a916c" font-size="15" font-weight="700" letter-spacing=".6">A beginning</text><text x="56" y="137.6" fill="#e6f2ea" font-size="60" font-weight="700" letter-spacing="-.5">FindYourFeathers</text><text x="56" y="181.4" fill="#c8d5ce" font-size="23">A place being kept.</text></g>
+    <path class="draw" pathLength="100" d="M877.8 69.5Q866.2 71.8 902.5 74.1" fill="none" stroke="#524063" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.80s"/>
+    <path class="draw" pathLength="100" d="M762.9 56.8Q746.3 65.4 789.8 74.1" fill="none" stroke="#524063" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.40s"/>
+    <path class="draw" pathLength="100" d="M902.5 74.1Q883.7 88.6 912.9 103.2" fill="none" stroke="#524063" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.05s"/>
+    <path class="draw" pathLength="100" d="M789.8 74.1Q730.7 87.3 731.5 100.5" fill="none" stroke="#524063" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.65s"/>
+    <path class="draw" pathLength="100" d="M912.9 103.2Q872.4 117.0 879.9 130.9" fill="none" stroke="#524063" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.30s"/>
+    <path class="draw" pathLength="100" d="M731.5 100.5Q689.4 114.3 707.3 128.1" fill="none" stroke="#524063" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.90s"/>
+    <path class="draw" pathLength="100" d="M879.9 130.9Q855.8 130.5 879.7 130.0" fill="none" stroke="#524063" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.55s"/>
+    <path class="draw" pathLength="100" d="M707.3 128.1Q685.1 137.8 722.9 147.5" fill="none" stroke="#524063" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:3.15s"/>
+    <path class="draw" pathLength="100" d="M879.7 130.0Q831.7 146.8 831.7 163.6" fill="none" stroke="#524063" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.80s"/>
+    <path class="draw" pathLength="100" d="M722.9 147.5Q674.1 160.5 685.3 173.6" fill="none" stroke="#524063" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:3.40s"/>
+    <path class="draw" pathLength="100" d="M831.7 163.6Q842.2 168.9 900.8 174.2" fill="none" stroke="#524063" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:3.05s"/>
+    <path class="draw" pathLength="100" d="M685.3 173.6Q682.4 186.1 739.6 198.5" fill="none" stroke="#524063" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:3.65s"/>
+    <circle class="arrive" style="animation-delay:1.40s" cx="762.9" cy="56.8" r="4.5" fill="#8c6aa0"/>
+    <circle class="arrive" style="animation-delay:1.65s" cx="789.8" cy="74.1" r="4.5" fill="#8c6aa0"/>
+    <circle class="arrive" style="animation-delay:1.90s" cx="731.5" cy="100.5" r="4.5" fill="#8c6aa0"/>
+    <circle class="arrive" style="animation-delay:2.15s" cx="707.3" cy="128.1" r="4.5" fill="#8c6aa0"/>
+    <circle class="arrive" style="animation-delay:2.40s" cx="722.9" cy="147.5" r="4.5" fill="#8c6aa0"/>
+    <circle class="arrive" style="animation-delay:2.65s" cx="685.3" cy="173.6" r="4.5" fill="#8c6aa0"/>
+    <circle class="arrive" style="animation-delay:2.90s" cx="739.6" cy="198.5" r="4.5" fill="#8c6aa0"/>
+    <circle class="arrive" style="animation-delay:2.20s" cx="877.8" cy="69.5" r="2.5" fill="#524063"/>
+    <circle class="arrive" style="animation-delay:2.45s" cx="902.5" cy="74.1" r="2.5" fill="#524063"/>
+    <circle class="arrive" style="animation-delay:2.70s" cx="912.9" cy="103.2" r="2.5" fill="#524063"/>
+    <circle class="arrive" style="animation-delay:2.95s" cx="879.9" cy="130.9" r="2.5" fill="#524063"/>
+    <circle class="arrive" style="animation-delay:3.20s" cx="879.7" cy="130.0" r="2.5" fill="#524063"/>
+    <circle class="arrive" style="animation-delay:3.45s" cx="831.7" cy="163.6" r="2.5" fill="#524063"/>
+    <circle class="arrive" style="animation-delay:3.70s" cx="900.8" cy="174.2" r="2.5" fill="#524063"/>
+    <circle class="halo" cx="1106.0" cy="112.7" r="18" fill="none" stroke="#c5b2d0" stroke-width="2"/>
+    <circle class="breathe" cx="1106.0" cy="112.7" r="14" fill="#8c6aa0"/>
+    <circle cx="1106.0" cy="112.7" r="5.5" fill="#f4edf7"/>
+    <rect x="0.0" y="248" width="300.5" height="12" fill="#4b3657"/><rect x="300.0" y="248" width="300.5" height="12" fill="#6d517d"/><rect x="600.0" y="248" width="300.5" height="12" fill="#8c6aa0"/><rect x="900.0" y="248" width="300.5" height="12" fill="#f4edf7"/>
+    <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><text x="56" y="72.0" fill="#9c7fad" font-size="15" font-weight="700" letter-spacing=".6">A beginning</text><text x="56" y="137.6" fill="#f4edf7" font-size="60" font-weight="700" letter-spacing="-.5">FindYourFeathers</text><text x="56" y="181.4" fill="#d7d0db" font-size="23">A place being kept.</text></g>
   </g>
 </svg>
