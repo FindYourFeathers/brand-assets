@@ -13,13 +13,15 @@
 |---|---|---|---|---|
 | <img src="assets/icons/shapes.svg" width="16" height="16" alt=""> | `assets/banner.svg` | this repository's front-door banner: a three-sided form | drawn by the lab's script, `make-banner.py` in `drasticstatic/my-template` | 2026-11-23 |
 | <img src="assets/icons/shapes.svg" width="16" height="16" alt=""> | `banner/banner.svg` | a placeholder banner with the home's name: thin threads leave one point | drawn by the same script | 2026-11-23 |
+| <img src="assets/icons/sparkles.svg" width="16" height="16" alt=""> | `logo/clear/feather-placeholder-on-light.svg` and its `-1024`, `-256`, `-64` PNGs | **a placeholder, not a logo:** one feather in deep plum and plum on a gold shaft, with a clear ground, for light pages and the foot of printed pages | drawn as SVG by Alfred, a helper working for Christopher W, at Christopher's request. Copied from nowhere. The plum is this home's tone; the gold is the gold-brown read on Heather's own site (2026-12-07). PNGs rendered in Chromium with a clear ground | 2026-12-08 |
+| <img src="assets/icons/sparkles.svg" width="16" height="16" alt=""> | `logo/clear/feather-placeholder-on-dark.svg` and its `-1024`, `-256`, `-64` PNGs | the same placeholder for dark pages: plum and a light plum on the gold shaft | the same drawing, in the tone's shades for dark pages | 2026-12-08 |
 | <img src="assets/icons/sparkles.svg" width="16" height="16" alt=""> | `assets/icons/` | the icons on these pages | Lucide (ISC), copied from the lab's template and recoloured | 2026-11-23 |
 
 ## <img src="assets/icons/sprout.svg" width="24" height="24" alt=""> The shelves
 
 | Folder | Holds |
 |---|---|
-| `logo/` | nothing |
+| `logo/` | no logo. In `logo/clear/`, one placeholder feather, for the foot of printed pages, until Heather says yes, asks for a change, or says no |
 | `photos/` | nothing |
 | `art/` | nothing |
 

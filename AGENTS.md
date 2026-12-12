@@ -30,6 +30,7 @@ This repository's `README.md`. Then, in this home's `ops-standard-operating-proc
 16. **Nothing private.** This repository is public once it is on GitHub. No path on anyone's computer, no private repository's contents, and no helper's notes go in it.
 17. **No picture without its row, and none without Heather's word.** A picture of Heather's arrives only when Heather brings it or says yes to it, and with a row in `PROVENANCE.md`: where it came from and the date. All rights stay Heather's, outside every licence here.
 18. **Never draw a mark for Heather.** No helper draws, recolours or re-letters a logo, and no banner here is one. The feathers on findyourfeathers.org are Heather's, and are not copied here.
+    - *Dec 11, 2026:* Christopher accepted the one placeholder feather in `logo/clear/` ("Heather's feather is great too!"). It is a stand-in, and it stays Heather's to replace or refuse. The rule stands for everything else: no helper draws another.
 19. **The tone is plum** (`8c6aa0`, `4b3657`, `6d517d`, `f4edf7`), the family this home's `proposals` wears. Its deep shade is the colour of the main button on findyourfeathers.org, as read on 2026-12-07.
 
 ## Where the words live
